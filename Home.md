@@ -27,7 +27,7 @@ GitHub를 이용한 협업 연습 저장소의 위키!
 
 #문서링크
 
-[Test1] (https://github.com/oran016/git_sourcetree/wiki/Test1)
+[Test 1] (https://github.com/oran016/git_sourcetree/wiki/Test 1)
 
 [테스트링크] (https://github.com/oran016/git_test)
 
